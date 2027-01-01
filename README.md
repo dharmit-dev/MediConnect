@@ -48,3 +48,13 @@ MediConnect/
 ├── .gitignore
 └── README.md
 ```
+
+---
+
+## Team & Supervision
+
+**Project ID:** `PRJ_CE_6_2027_40`  
+**Institution:** Devang Patel Institute of Advance Technology and Research (DEPSTAR), CHARUSAT  
+**Faculty Guide:** Mr. Hiteshkumar Makwana  
+
+Developed by a 5-member B.Tech (6th Semester) team as a full-stack capstone project.
