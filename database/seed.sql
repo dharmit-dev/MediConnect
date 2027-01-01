@@ -1,0 +1,2 @@
+-- Synthetic Demo Seed Data for MediConnect (Do NOT use real patient data)
+-- Auto-seeded idempotently on API startup via backend/app/seed_data.py (Demo@123)

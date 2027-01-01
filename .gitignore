@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Env & secrets
+.env
+.env.local
+*.db
+
+# Builds
+.next/
+dist/
+build/
+.expo/
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
